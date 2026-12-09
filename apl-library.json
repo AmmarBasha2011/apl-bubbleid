@@ -1,20 +1,20 @@
 {
-  "name": "bubbleid",
-  "package": "bubbleid",
-  "version": "1.0.0",
-  "title": "مكتبة bubbleid — مكتبة BubbleID للغة APL للغة APL",
-  "description": "مكتبة BubbleID للغة APL. كلمات عربية للغة APL تلف حزمة BubbleID.",
-  "entry": "bubbleid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bubbleid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bubbleid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bubbleid"
+ "name": "bubbleid",
+ "package": "bubbleid",
+ "version": "1.0.0",
+ "title": "مكتبة bubbleid للغة APL",
+ "description": "مكتبة BubbleID للغة APL. كلمات عربية للغة APL تلف حزمة BubbleID.",
+ "entry": "bubbleid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bubbleid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bubbleid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bubbleid"
 }
